@@ -1,16 +1,17 @@
-## Hi there 👋
+# Hi there 👋
 
-<!--
-**fum-is-chum/fum-is-chum** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I'm a frontend engineer skilled in **TypeScript**, **React**, and **Node.js** development. Previously worked with Angular, now fully focused on building on the **Sui Blockchain**.
 
-Here are some ideas to get you started:
+## About Me
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+- 🔭 Currently building on **Sui Blockchain**
+- 📝 Interested in **Sui Move** language and smart contract development
+- 🌱 Always interested in learning new tech, solving programming problems, and optimizing code
+- 🛠️ Passionate about writing **SDKs** that apply best practices of design patterns
+- ⚡ Former Angular dev, converted to the React side
+
+## Tech Stack
+
+**Frontend:** TypeScript · React · Node.js  
+**Blockchain:** Sui · Move  
+**Previously:** Angular
