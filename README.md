@@ -13,5 +13,5 @@ I'm a frontend engineer skilled in **TypeScript**, **React**, and **Node.js** de
 ## Tech Stack
 
 **Frontend:** TypeScript · React · Node.js  
-**Blockchain:** Sui · Move  
+**Blockchain:** Sui Move  
 **Previously:** Angular
